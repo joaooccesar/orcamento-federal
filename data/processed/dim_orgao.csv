@@ -1,0 +1,352 @@
+﻿cod_unidade;unidade;cod_orgao_subordinado;orgao_subordinado;cod_orgao_superior;orgao_superior
+03101;TRIBUNAL DE CONTAS DA UNIAO;03000;Tribunal de Contas da União - Unidades com vínculo direto;03000;Tribunal de Contas da União
+12101;JUSTICA FEDERAL DE PRIMEIRO GRAU;12000;Justiça Federal - Unidades com vínculo direto;12000;Justiça Federal
+13101;JUSTICA MILITAR;13000;Justiça Militar - Unidades com vínculo direto;13000;Justiça Militar
+14101;TRIBUNAL SUPERIOR ELEITORAL;14000;Justiça Eleitoral - Unidades com vínculo direto;14000;Justiça Eleitoral
+20101;PRESIDENCIA DA REPUBLICA;20101;Presidência da República;20000;Presidência da República
+20118;AGENCIA BRASILEIRA DE INTELIGENCIA - ABIN;20101;Presidência da República;20000;Presidência da República
+20204;INST.NAC.DE TECNOLOGIA DA INFORMACAO-ITI;24208;Instituto Nacional de Tecnologia da Informação;46000;Ministério da Gestão e da Inovação em Serviços Públicos
+20415;EMPRESA BRASIL DE COMUNICACAO;20415;Empresa Brasil de Comunicação;20000;Presidência da República
+20927;FUNDO DE IMPRENSA NACIONAL;20116;Fundo de Imprensa Nacional;20000;Presidência da República
+22101;MINISTERIO DA AGRICULTURA E PECUARIA;22000;Ministério da Agricultura e Pecuária - Unidades com vínculo direto;22000;Ministério da Agricultura e Pecuária
+22202;EMPRESA BRASILEIRA DE PESQUISA AGROPECUARIA;22202;Empresa Brasileira de Pesquisa Agropecuária;22000;Ministério da Agricultura e Pecuária
+22906;FUNDO DE DEFESA DA ECONOMIA CAFEEIRA;22905;Fundo de Defesa da Economia Cafeeira;22000;Ministério da Agricultura e Pecuária
+24101;MINIST. DA CIENCIA, TECNOLOGIA E INOVOVACAO;24000;Ministério da Ciência, Tecnologia e Inovação - Unidades com vínculo direto;24000;Ministério da Ciência, Tecnologia e Inovação
+24201;CONSELHO NAC.DE DESENV.CIENTIF.E TECNOLOGICO;20501;Conselho Nacional de Desenvolvimento Científico e Tecnológico;24000;Ministério da Ciência, Tecnologia e Inovação
+24204;COMISSAO NACIONAL DE ENERGIA NUCLEAR - CNEN;20301;Comissão Nacional de Energia Nuclear;24000;Ministério da Ciência, Tecnologia e Inovação
+24205;AGENCIA ESPACIAL BRASILEIRA - AEB;20402;Agência Espacial Brasileira;24000;Ministério da Ciência, Tecnologia e Inovação
+24209;CENTRO NAC DE TECN ELETRONICA AVANCADA S/A;24209;Centro Nacional de Tecnologia Eletrônica Avançada S.A.;24000;Ministério da Ciência, Tecnologia e Inovação
+24901;FUNDO NACIONAL DE DESENV.CIENT.E TECNOLOGICO;24901;Fundo Nacional de Desenvolvimento Científico e Tecnológico;24000;Ministério da Ciência, Tecnologia e Inovação
+25101;MINISTERIO DA FAZENDA;25000;Ministério da Fazenda - Unidades com vínculo direto;25000;Ministério da Fazenda
+25103;SEC ESPECIAL DA RECEITA FEDERAL DO BRASIL;25801;Receita Federal do Brasil;25000;Ministério da Fazenda
+25104;PROCURADORIA GERAL DA FAZENDA NACIONAL;25000;Ministério da Fazenda - Unidades com vínculo direto;25000;Ministério da Fazenda
+25203;COMISSAO DE VALORES MOBILIARIOS;25203;Comissão de Valores Mobiliários;25000;Ministério da Fazenda
+25208;SUPERINTENDENCIA DE SEGUROS PRIVADOS;25208;Superintendência de Seguros Privados;25000;Ministério da Fazenda
+25903;FUNDO DE COMPENSACAO E VARIACOES SALARIAIS;25901;Fundo de Compensação de Variações Salariais;25000;Ministério da Fazenda
+26101;MINISTERIO DA EDUCACAO;26000;Ministério da Educação - Unidades com vínculo direto;26000;Ministério da Educação
+26104;INSTITUTO NACIONAL DE EDUCACAO DE SURDOS;26000;Ministério da Educação - Unidades com vínculo direto;26000;Ministério da Educação
+26105;INSTITUTO BENJAMIN CONSTANT;26000;Ministério da Educação - Unidades com vínculo direto;26000;Ministério da Educação
+26201;COLEGIO PEDRO II;26201;Colégio Pedro II;26000;Ministério da Educação
+26230;FUND. UNIVERSIDADE FEDERAL VALE SAO FRANCISCO;26230;Fundação Universidade Federal do Vale do São Francisco;26000;Ministério da Educação
+26231;UNIVERSIDADE FEDERAL DE ALAGOAS;26231;Universidade Federal de Alagoas;26000;Ministério da Educação
+26232;UNIVERSIDADE FEDERAL DA BAHIA;26232;Universidade Federal da Bahia;26000;Ministério da Educação
+26233;UNIVERSIDADE FEDERAL DO CEARA;26233;Universidade Federal do Ceará;26000;Ministério da Educação
+26234;UNIVERSIDADE FEDERAL DO ESPIRITO SANTO;26234;Universidade Federal do Espírito Santo;26000;Ministério da Educação
+26235;UNIVERSIDADE FEDERAL DE GOIAS;26235;Universidade Federal de Goiás;26000;Ministério da Educação
+26236;UNIVERSIDADE FEDERAL FLUMINENSE;26236;Universidade Federal Fluminense;26000;Ministério da Educação
+26237;UNIVERSIDADE FEDERAL DE JUIZ DE FORA;26237;Universidade Federal de Juiz de Fora;26000;Ministério da Educação
+26238;UNIVERSIDADE FEDERAL DE MINAS GERAIS;26238;Universidade Federal de Minas Gerais;26000;Ministério da Educação
+26239;UNIVERSIDADE FEDERAL DO PARA;26239;Universidade Federal do Pará;26000;Ministério da Educação
+26240;UNIVERSIDADE FEDERAL DA PARAIBA;26240;Universidade Federal da Paraíba;26000;Ministério da Educação
+26241;UNIVERSIDADE FEDERAL DO PARANA;26241;Universidade Federal do Paraná;26000;Ministério da Educação
+26242;UNIVERSIDADE FEDERAL DE PERNAMBUCO;26242;Universidade Federal de Pernambuco;26000;Ministério da Educação
+26243;UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE;26243;Universidade Federal do Rio Grande do Norte;26000;Ministério da Educação
+26244;UNIVERSIDADE FEDERAL DO RIO GRANDE DO SUL;26244;Universidade Federal do Rio Grande do Sul;26000;Ministério da Educação
+26245;UNIVERSIDADE FEDERAL DO RIO DE JANEIRO;26245;Universidade Federal do Rio de Janeiro;26000;Ministério da Educação
+26246;UNIVERSIDADE FEDERAL DE SANTA CATARINA;26246;Universidade Federal de Santa Catarina;26000;Ministério da Educação
+26247;UNIVERSIDADE FEDERAL DE SANTA MARIA;26247;Universidade Federal de Santa Maria;26000;Ministério da Educação
+26248;UNIVERSIDADE FEDERAL RURAL DE PERNAMBUCO;26248;Universidade Federal Rural de Pernambuco;26000;Ministério da Educação
+26249;UNIVERSIDADE FEDERAL RURAL DO RIO DE JANEIRO;26249;Universidade Federal Rural do Rio de Janeiro;26000;Ministério da Educação
+26250;UNIVERSIDADE FEDERAL DE RORAIMA;26250;Universidade Federal de Roraima;26000;Ministério da Educação
+26251;FUNDACAO UNIVERSIDADE FEDERAL DE TOCANTINS;26251;Fundação Universidade Federal do Tocantins;26000;Ministério da Educação
+26252;UNIVERSIDADE FEDERAL DE CAMPINA GRANDE;26252;Universidade Federal de Campina Grande;26000;Ministério da Educação
+26253;UNIVERSIDADE FEDERAL RURAL DA AMAZONIA;26253;Universidade Federal Rural da Amazônia;26000;Ministério da Educação
+26254;UNIVERSIDADE FEDERAL DO TRIANGULO MINEIRO;26254;Universidade Federal do Triângulo Mineiro;26000;Ministério da Educação
+26255;UNIVERSIDADE FED.VALES JEQUITINHONHA E MUCURI;26255;Universidade Federal dos Vales do Jequitinhonha e Mucuri;26000;Ministério da Educação
+26256;CENTRO FED.DE EDUC.TECNOL.CELSO S.DA FONSECA;26256;Centro Federal de Educação Tecnológica Celso Suckow da Fonseca;26000;Ministério da Educação
+26257;CENTRO FED.DE EDUC.TECNOL.DE MINAS GERAIS;26257;Centro Federal de Educação Tecnológica de Minas Gerais;26000;Ministério da Educação
+26258;UNIVERSIDADE TECNOLOGICA FEDERAL DO PARANA;26258;Universidade Tecnológica Federal do Paraná;26000;Ministério da Educação
+26260;UNIVERSIDADE FEDERAL DE ALFENAS;26260;Universidade Federal de Alfenas;26000;Ministério da Educação
+26261;UNIVERSIDADE FEDERAL DE ITAJUBA - MG;26261;Universidade Federal de Itajubá;26000;Ministério da Educação
+26262;UNIVERSIDADE FEDERAL DE SAO PAULO;26262;Universidade Federal de São Paulo;26000;Ministério da Educação
+26263;UNIVERSIDADE FEDERAL DE LAVRAS;26263;Universidade Federal de Lavras;26000;Ministério da Educação
+26264;UNIVERSIDADE FEDERAL RURAL DO SEMI-ARIDO;26264;Universidade Federal Rural do Semi-Árido;26000;Ministério da Educação
+26266;FUNDACAO UNIVERSIDADE FEDERAL DO PAMPA;26266;Fundação Universidade Federal do Pampa;26000;Ministério da Educação
+26267;UNIVERS. FEDERAL DA INTEG. LATINO AMERICANA;26267;Universidade Federal da Integração Latino-Americana;26000;Ministério da Educação
+26268;FUNDACAO UNIVERSIDADE FEDERAL DE RONDONIA;26268;Fundação Universidade Federal de Rondônia;26000;Ministério da Educação
+26269;UNIVERSIDADE FEDERAL DO ESTADO RIO DE JANEIRO;26269;Universidade Federal do Estado do Rio de Janeiro;26000;Ministério da Educação
+26270;FUNDACAO UNIVERSIDADE DO AMAZONAS;26270;Fundação Universidade do Amazonas;26000;Ministério da Educação
+26271;FUNDACAO UNIVERSIDADE DE BRASILIA;26271;Fundação Universidade de Brasília;26000;Ministério da Educação
+26272;FUNDACAO UNIVERSIDADE DO MARANHAO;26272;Fundação Universidade do Maranhão;26000;Ministério da Educação
+26273;UNIVERSIDADE FEDERAL DO RIO GRANDE - FURG;26273;Universidade Federal do Rio Grande;26000;Ministério da Educação
+26274;FUNDACAO UNIVERSIDADE FEDERAL DE UBERLANDIA;26274;Fundação Universidade Federal de Uberlândia;26000;Ministério da Educação
+26275;FUNDACAO UNIVERSIDADE FEDERAL DO ACRE;26275;Fundação Universidade Federal do Acre;26000;Ministério da Educação
+26276;FUNDACAO UNIVERSIDADE FEDERAL DE MATO GROSSO;26276;Fundação Universidade Federal do Mato Grosso;26000;Ministério da Educação
+26277;FUNDACAO UNIVERSIDADE FEDERAL DE OURO PRETO;26277;Universidade Federal de Ouro Preto;26000;Ministério da Educação
+26278;FUNDACAO UNIVERSIDADE FEDERAL DE PELOTAS;26278;Fundação Universidade Federal de Pelotas;26000;Ministério da Educação
+26279;FUNDACAO UNIVERSIDADE FEDERAL DO PIAUI;26279;Fundação Universidade Federal do Piauí;26000;Ministério da Educação
+26280;FUNDACAO UNIVERSIDADE FEDERAL DE SAO CARLOS;26280;Fundação Universidade Federal de São Carlos;26000;Ministério da Educação
+26281;FUNDACAO UNIVERSIDADE FEDERAL DE SERGIPE;26281;Fundação Universidade Federal de Sergipe;26000;Ministério da Educação
+26282;FUNDACAO UNIVERSIDADE FEDERAL DE VICOSA;26282;Universidade Federal de Viçosa;26000;Ministério da Educação
+26283;FUNDACAO UNIVERSIDADE FED.DE MATO GROS.DO SUL;26283;Fundação Universidade Federal do Mato Grosso do Sul;26000;Ministério da Educação
+26284;FUN.UNIV.FED.DE CIENCIAS DA SAUDE DE P.ALEGRE;26284;Fundação Universidade Federal de Ciências da Saúde de Porto Alegre;26000;Ministério da Educação
+26285;FUNDACAO UNIVERSIDADE FEDERAL DE S.J.DEL-REI;26285;Fundação Universidade Federal de São João Del-Rei;26000;Ministério da Educação
+26286;FUNDACAO UNIVERSIDADE FEDERAL DO AMAPA;26286;Fundação Universidade Federal do Amapá;26000;Ministério da Educação
+26290;INEP-INST.NAC.DE ESTUDOS E PESQ.EDUCACIONAIS;26290;Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira;26000;Ministério da Educação
+26291;FUND.COORD.DE APERF.DE PESSOAL NIVEL SUPERIOR;26291;Fundação Coordenação de Aperfeiçoamento de Pessoal de Nível Superior;26000;Ministério da Educação
+26292;FUNDACAO JOAQUIM NABUCO;26292;Fundação Joaquim Nabuco;26000;Ministério da Educação
+26294;HOSPITAL DE CLINICAS DE PORTO ALEGRE;26294;Hospital de Clínicas de Porto Alegre;26000;Ministério da Educação
+26298;FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCACAO;26298;Fundo Nacional de Desenvolvimento da Educação;26000;Ministério da Educação
+26350;FUNDACAO UNIVERSIDADE FED. DA GRANDE DOURADOS;26350;Fundação Universidade Federal da Grande Dourados;26000;Ministério da Educação
+26351;UNIVERSIDADE FEDERAL DO RECONCAVO DA BAHIA;26351;Universidade Federal do Recôncavo da Bahia;26000;Ministério da Educação
+26352;FUNDACAO UNIVERSIDADE FEDERAL DO ABC;26352;Fundação Universidade Federal do ABC;26000;Ministério da Educação
+26358;HOSPITAL UNIVERSITARIO PROF.ALBERTO NUNES;26231;Universidade Federal de Alagoas;26000;Ministério da Educação
+26359;COMPLEXO HOSPITALAR E DE SAUDE DA UFBA;26232;Universidade Federal da Bahia;26000;Ministério da Educação
+26362;HOSPITAL UNIVERSITARIO WALTER CANTIDIO;26233;Universidade Federal do Ceará;26000;Ministério da Educação
+26363;MATERNIDADE ASSIS CHATEAUBRIAN;26233;Universidade Federal do Ceará;26000;Ministério da Educação
+26364;HOSPITAL UNIVERSIT. CASSIANO ANTONIO MORAIS;26234;Universidade Federal do Espírito Santo;26000;Ministério da Educação
+26365;HOSPITAL DAS CLINICAS DA UFGO;26235;Universidade Federal de Goiás;26000;Ministério da Educação
+26366;HOSPITAL UNIVERSITARIO ANTONIO PEDRO;26236;Universidade Federal Fluminense;26000;Ministério da Educação
+26367;HOSPITAL UNIVERSITARIO DA UFJF;26237;Universidade Federal de Juiz de Fora;26000;Ministério da Educação
+26368;HOSPITAL UNIVERSITARIO DA UFMG;26238;Universidade Federal de Minas Gerais;26000;Ministério da Educação
+26369;HOSPITAL UNIVERSITARIO JOAO DE BARROS BARRETO;26239;Universidade Federal do Pará;26000;Ministério da Educação
+26370;HOSPITAL UNIVERSITARIO BETINA FERRO SOUZA;26239;Universidade Federal do Pará;26000;Ministério da Educação
+26371;HOSPITAL UNIVERSITARIO LAURO WANDERLEY;26240;Universidade Federal da Paraíba;26000;Ministério da Educação
+26372;HOSPITAL DE CLINICAS DA UFPR;26241;Universidade Federal do Paraná;26000;Ministério da Educação
+26373;HOSPITAL DAS CLINICAS DA UFPE;26242;Universidade Federal de Pernambuco;26000;Ministério da Educação
+26374;COMPLEXO HOSPITALAR E DE SAUDE DA UFRN;26243;Universidade Federal do Rio Grande do Norte;26000;Ministério da Educação
+26378;COMPLEXO HOSPITALAR E DE SAUDE DA UFRJ;26245;Universidade Federal do Rio de Janeiro;26000;Ministério da Educação
+26385;HOSPITAL UNIVERSITARIO DA UFGD;26350;Fundação Universidade Federal da Grande Dourados;26000;Ministério da Educação
+26386;HOSPITAL UNIVER.POLYDORO ERNANI DE SAO THIAGO;26246;Universidade Federal de Santa Catarina;26000;Ministério da Educação
+26387;HOSPITAL UNIVERSITARIO DA UFSM;26247;Universidade Federal de Santa Maria;26000;Ministério da Educação
+26388;HOSPITAL UNIVERSITARIO ALCIDES CARNEIRO;26252;Universidade Federal de Campina Grande;26000;Ministério da Educação
+26389;HOSPITAL UNIVERSITARIO DA UFTM;26254;Universidade Federal do Triângulo Mineiro;26000;Ministério da Educação
+26391;HOSPITAL UNIVERSITARIO GAFFREE E GUINLE;26269;Universidade Federal do Estado do Rio de Janeiro;26000;Ministério da Educação
+26392;HOSPITAL GETULIO VARGAS;26270;Fundação Universidade do Amazonas;26000;Ministério da Educação
+26393;HOSPITAL UNIVERSITARIO DE BRASILIA;26271;Fundação Universidade de Brasília;26000;Ministério da Educação
+26394;HOSPITAL UNIVERSITARIO DA FUMA;26272;Fundação Universidade do Maranhão;26000;Ministério da Educação
+26395;HOSPITAL UNIVERSITARIO MIGUEL RIET JUNIOR;26273;Universidade Federal do Rio Grande;26000;Ministério da Educação
+26396;HOSP.DAS CLINICAS DA UNIV.FED.DE UBERLANDIA;26274;Fundação Universidade Federal de Uberlândia;26000;Ministério da Educação
+26397;HOSPITAL JULIO MULLER;26276;Fundação Universidade Federal do Mato Grosso;26000;Ministério da Educação
+26398;HOSPITAL DAS CLINICAS DA FUFPEL;26278;Fundação Universidade Federal de Pelotas;26000;Ministério da Educação
+26399;HOSPITAL UNIVERSITARIO DA FUFPI;26279;Fundação Universidade Federal do Piauí;26000;Ministério da Educação
+26400;HOSPITAL UNIVERSITARIO DA FUFSE;26281;Fundação Universidade Federal de Sergipe;26000;Ministério da Educação
+26402;INST.FED.DE EDUC.,CIENC.E TEC.DE ALAGOAS;26402;Instituto Federal de Educação, Ciência e Tecnologia de Alagoas;26000;Ministério da Educação
+26403;INST.FED.DE EDUC.,CIENC.E TEC.DO AMAZONAS;26403;Instituto Federal de Educação, Ciência e Tecnologia do Amazonas;26000;Ministério da Educação
+26404;INST.FED.DE EDUC.,CIENC.E TEC.BAIANO;26404;Instituto Federal de Educação, Ciência e Tecnologia Baiano;26000;Ministério da Educação
+26405;INST.FED.DE EDUC.,CIENC.E TEC.DO CEARA;26405;Instituto Federal de Educação, Ciência e Tecnologia do Ceará;26000;Ministério da Educação
+26406;INST.FED.DE EDUC.,CIENC.E TEC.DO ESP.SANTO;26406;Instituto Federal de Educação, Ciência e Tecnologia do Espírito Santo;26000;Ministério da Educação
+26407;INST.FED.DE EDUC.,CIENC.E TEC.GOIANO;26407;Instituto Federal de Educação, Ciência e Tecnologia Goiano;26000;Ministério da Educação
+26408;INST.FED.DE EDUC.,CIENC.E TEC.DO MARANHAO;26408;Instituto Federal de Educação, Ciência e Tecnologia do Maranhão;26000;Ministério da Educação
+26409;INST.FED.DE EDUC.,CIENC.E TEC.DE MINAS GERAIS;26409;Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais;26000;Ministério da Educação
+26410;INST.FED.DE EDUC.,CIENC.E TEC.DO NORTE DE MG;26410;Instituto Federal de Educação, Ciência e Tecnologia do Norte de Minas Gerais;26000;Ministério da Educação
+26411;INST.FED.DE EDUC.,CIENC.E TEC.DO SUDESTE MG;26411;Instituto Federal de Educação, Ciência e Tecnologia do Sudeste de Minas Gerais;26000;Ministério da Educação
+26412;INST.FED.DE EDUC.,CIENC.E TEC.DO SUL DE MG;26412;Instituto Federal de Educação, Ciência e Tecnologia do Sul de Minas Gerais;26000;Ministério da Educação
+26413;INST.FED.DE EDUC.,CIENC.E TEC.DO TRIA.MINEIRO;26413;Instituto Federal de Educação, Ciência e Tecnologia do Triângulo Mineiro;26000;Ministério da Educação
+26414;INST.FED.DE EDUC.,CIENC.E TEC.DO MATO GROSSO;26414;Instituto Federal de Educação, Ciência e Tecnologia do Mato Grosso;26000;Ministério da Educação
+26415;INST.FED.DE EDUC.,CIENC.E TEC.DO MAT.G.DO SUL;26415;Instituto Federal de Educação, Ciência e Tecnologia do Mato Grosso do Sul;26000;Ministério da Educação
+26416;INST.FED.DE EDUC.,CIENC.E TEC.DO PARA;26416;Instituto Federal de Educação, Ciência e Tecnologia do Pará;26000;Ministério da Educação
+26417;INST.FED.DE EDUC.,CIENC.E TEC.DA PARAIBA;26417;Instituto Federal de Educação, Ciência e Tecnologia da Paraíba;26000;Ministério da Educação
+26418;INST.FED.DE EDUC.,CIENC.E TEC.DE PERNAMBUCO;26418;Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco;26000;Ministério da Educação
+26419;INST.FED.DE EDUC.,CIENC.E TEC.DO RS;26419;Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul;26000;Ministério da Educação
+26420;INST.FED.DE EDUC.,CIENC.E TEC.FARROUPILHA;26420;Instituto Federal de Educação, Ciência e Tecnologia Farroupilha;26000;Ministério da Educação
+26421;INST.FED.DE EDUC.,CIENC.E TEC.DE RONDONIA;26421;Instituto Federal de Educação, Ciência e Tecnologia de Rondônia;26000;Ministério da Educação
+26422;INST.FED.DE EDUC.,CIENC.E TEC.CATARINENSE;26422;Instituto Federal de Educação, Ciência e Tecnologia Catarinense;26000;Ministério da Educação
+26423;INST.FED.DE EDUC.,CIENC.E TEC.DE SERGIPE;26423;Instituto Federal de Educação, Ciência e Tecnologia de Sergipe;26000;Ministério da Educação
+26424;INST.FED.DE EDUC.,CIENC.E TEC.DO TOCANTINS;26424;Instituto Federal de Educação, Ciência e Tecnologia do Tocantins;26000;Ministério da Educação
+26425;INST.FED.DE EDUC.,CIENC.E TEC.DO ACRE;26425;Instituto Federal de Educação, Ciência e Tecnologia do Acre;26000;Ministério da Educação
+26426;INST.FED.DE EDUC.,CIENC.E TEC.DO AMAPA;26426;Instituto Federal de Educação, Ciência e Tecnologia do Amapá;26000;Ministério da Educação
+26427;INST.FED.DE EDUC.,CIENC.E TEC.DA BAHIA;26427;Instituto Federal de Educação, Ciência e Tecnologia da Bahia;26000;Ministério da Educação
+26428;INST.FED.DE EDUC.,CIENC.E TEC.DE BRASILIA;26428;Instituto Federal de Educação, Ciência e Tecnologia de Brasília;26000;Ministério da Educação
+26429;INST.FED.DE EDUC.,CIENC.E TEC.DE GOIAS;26429;Instituto Federal de Educação, Ciência e Tecnologia de Goiás;26000;Ministério da Educação
+26430;INST.FED.DE ED.,CIENC.E TEC.DO S.PERNAMBUCANO;26430;Instituto Federal de Educação, Ciência e Tecnologia do Sertão de Pernambuco;26000;Ministério da Educação
+26431;INST.FED.DE EDUC.,CIENC.E TEC.DO PIAUI;26431;Instituto Federal de Educação, Ciência e Tecnologia do Piauí;26000;Ministério da Educação
+26432;INSTITUTO FEDERAL DO PARANA - IFPR;26432;Instituto Federal do Paraná;26000;Ministério da Educação
+26433;INST.FED.DE EDUC.,CIENC.E TEC.DO R.DE JANEIRO;26433;Instituto Federal de Educação, Ciência e Tecnologia do Rio de Janeiro;26000;Ministério da Educação
+26434;INST.FED.DE EDUC.,CIENC.E TEC.FLUMINENSE;26434;Instituto Federal de Educação, Ciência e Tecnologia Fluminense;26000;Ministério da Educação
+26435;INST.FED.DE EDUC.,CIENC.E TEC.DO RN;26435;Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte;26000;Ministério da Educação
+26436;INST.FED.DE EDUC.,CIE.E TEC.SUL-RIO-GRANDENSE;26436;Instituto Federal de Educação, Ciência e Tecnologia Sul-rio-grandense;26000;Ministério da Educação
+26437;INST.FED.DE EDUC.,CIENC.E TEC.DE RORAIMA;26437;Instituto Federal de Educação, Ciência e Tecnologia de Roraima;26000;Ministério da Educação
+26438;INST.FED.DE EDUC.,CIENC.E TEC.DE STA.CATARINA;26438;Instituto Federal de Educação, Ciência e Tecnologia de Santa Catarina;26000;Ministério da Educação
+26439;INST.FED.DE EDUC.,CIENC.E TEC.DE SAO PAULO;26439;Instituto Federal de Educação, Ciência e Tecnologia de São Paulo;26000;Ministério da Educação
+26440;UNIVERSIDADE FEDERAL DA FRONTEIRA SUL;26440;Universidade Federal da Fronteira Sul;26000;Ministério da Educação
+26441;UNIVERSIDADE FEDERAL DO OESTE DO PARA;26441;Universidade Federal do Oeste do Pará;26000;Ministério da Educação
+26442;UNIV.DA INTEG.INTERN.DA LUSOF.AFRO-BRASILEIRA;26442;Universidade da Integração Internacional da Lusofonia Afro-Brasileira;26000;Ministério da Educação
+26443;HU BRASIL/EMPRESA BRAS.DE SERV.HOSPITALARES.;26443;Empresa Brasileira de Serviços Hospitalares;26000;Ministério da Educação
+26445;HOSPITAL UNIVERSITARIO DA UNIFESP;26262;Universidade Federal de São Paulo;26000;Ministério da Educação
+26447;UNIVERSIDADE FEDERAL DO OESTE DA BAHIA - UFOB;26447;Universidade Federal do Oeste da Bahia;26000;Ministério da Educação
+26448;UNIV.FED.DO SUL E SUDESTE DO PARA - UNIFESSPA;26448;Universidade Federal do Sul e Sudeste do Pará;26000;Ministério da Educação
+26449;UNIVERSIDADE FEDERAL DO CARIRI - UFCA;26449;Universidade Federal do Cariri;26000;Ministério da Educação
+26450;UNIVERSIDADE FEDERAL DO SUL DA BAHIA;26450;Universidade Federal do Sul da Bahia;26000;Ministério da Educação
+26452;UNIVERSIDADE FEDERAL DE CATALAO;26452;Universidade Federal de Catalão;26000;Ministério da Educação
+26453;UNIVERSIDADE FEDERAL DE JATAI;26453;Universidade Federal de Jataí;26000;Ministério da Educação
+26454;UNIVERSIDADE FEDERAL DE RONDONOPOLIS;26454;Universidade Federal de Rondonópolis;26000;Ministério da Educação
+26455;UNIVERSIDADE FEDERAL DO DELTA DO PARNAIBA;26455;Universidade Federal do Delta do Parnaíba;26000;Ministério da Educação
+26456;UNIVERSIDADE FEDERAL DO AGRESTE DE PERNAMBUCO;26456;Universidade Federal do Agreste de Pernambuco;26000;Ministério da Educação
+26457;UNIVERSIDADE FEDERAL DO NORTE DO TOCANTINS;26457;Universidade Federal do Norte do Tocantins;26000;Ministério da Educação
+28101;MINIST.DESENVOLV.INDUSTR.COMERCIO E SERVICOS;28000;Ministério do Desenvolvimento, Indústria, Comércio e Serviços - Unidades com vínculo direto;28000;Ministério do Desenvolvimento, Indústria, Comércio e Serviços
+28202;INSTIT.NAC. DE METROL. QUALID. E TECNOLOGIA;30203;Instituto Nacional de Metrologia, Qualidade e Tecnologia;28000;Ministério do Desenvolvimento, Indústria, Comércio e Serviços
+28203;INSTITUTO NACIONAL DA PROPRIEDADE INDUSTRIAL;30204;Instituto Nacional da Propriedade Industrial;28000;Ministério do Desenvolvimento, Indústria, Comércio e Serviços
+28233;SUPERINTENDENCIA DA ZONA FRANCA DE MANAUS;20603;Superintendência da Zona Franca de Manaus;28000;Ministério do Desenvolvimento, Indústria, Comércio e Serviços
+28904;FUNDO DE GAR.P/PROMOC.DA COMPETITIVIDADE-FGPC;28500;Fundo de Garantia para a Promoção da Competitividade;28000;Ministério do Desenvolvimento, Indústria, Comércio e Serviços
+30101;MINISTERIO DA JUSTICA E SEGURANCA PUBLICA;30000;Ministério da Justiça e Segurança Pública - Unidades com vínculo direto;30000;Ministério da Justiça e Segurança Pública
+30107;DEPARTAMENTO DE POLICIA RODOVIARIA FEDERAL;30802;Polícia Rodoviária Federal;30000;Ministério da Justiça e Segurança Pública
+30108;DEPARTAMENTO DE POLICIA FEDERAL;30108;Polícia Federal;30000;Ministério da Justiça e Segurança Pública
+30205;FUND. NACIONAL DOS POVOS INDIGENAS - PATR.IND;30205;Fundação Nacional do Índio - Patrimônio Indígena;84000;Ministério dos Povos Indígenas
+30211;CONSELHO ADMINISTRATIVO DE DEFESA ECONOMICA;30211;Conselho Administrativo de Defesa Econômica;30000;Ministério da Justiça e Segurança Pública
+30212;AUTORIDADE NACIONAL DE PROTECAO DE DADOS-ANPD;30212;Autoridade Nacional de Proteção de Dados;30000;Ministério da Justiça e Segurança Pública
+30905;FUNDO DE DEFESA DOS DIREITOS DIFUSOS;30905;Fundo de Defesa de Direitos Difusos;30000;Ministério da Justiça e Segurança Pública
+30907;FUNDO PENITENCIARIO NACIONAL - FUNPEN;30907;Fundo Penitenciário Nacional;30000;Ministério da Justiça e Segurança Pública
+30911;FUNDO NACIONAL DE SEGURANCA PUBLICA - FNSP;30911;Fundo Nacional de Segurança Pública;30000;Ministério da Justiça e Segurança Pública
+30912;FUNDO NACIONAL ANTIDROGAS;30912;Fundo Nacional Antidrogas;30000;Ministério da Justiça e Segurança Pública
+32101;MINISTERIO DE MINAS E ENERGIA;32000;Ministério de Minas e Energia - Unidades com vínculo direto;32000;Ministério de Minas e Energia
+32202;COMPANHIA DE PESQUISA DE RECURSOS MINERAIS;29208;Companhia de Pesquisa de Recursos Minerais;32000;Ministério de Minas e Energia
+32265;AGENCIA NACIONAL DO PETROLEO - ANP;32205;Agência Nacional do Petróleo, Gás Natural e Biocombustíveis;32000;Ministério de Minas e Energia
+32266;AGENCIA NACIONAL DE ENERGIA ELETRICA - ANEEL;32210;Agência Nacional de Energia Elétrica;32000;Ministério de Minas e Energia
+32314;EMPRESA DE PESQUISA ENERGETICA - EPE;32314;Empresa de Pesquisa Energética;32000;Ministério de Minas e Energia
+32396;AGENCIA NACIONAL DE MINERACAO;32396;Agência Nacional de Mineração;32000;Ministério de Minas e Energia
+32398;NUCLEBRAS EQUIPAMENTOS PESADOS S/A;20302;Nuclebrás Equipamentos Pesados S.A.;32000;Ministério de Minas e Energia
+32401;AUTORIDADE NACIONAL DE SEGURANCA NUCLEAR;32401;AUTORIDADE NACIONAL DE SEGURANCA NUCLEAR;32000;Ministério de Minas e Energia
+33101;MINISTERIO DA PREVIDENCIA SOCIAL;33000;Ministério da Previdência Social - Unidades com vínculo direto;33000;Ministério da Previdência Social
+33201;INSTITUTO NACIONAL DO SEGURO SOCIAL;37202;Instituto Nacional do Seguro Social;33000;Ministério da Previdência Social
+33206;SUPERINT.NACIONAL DE PREVIDENCIA COMPLEMENTAR;33206;Superintendência Nacional de Previdência Complementar;33000;Ministério da Previdência Social
+33904;FUNDO DO REGIME GERAL DA PREVIDENCIA SOCIAL;37904;Fundo do Regime Geral da Previdência Social;33000;Ministério da Previdência Social
+35101;MINISTERIO DAS RELACOES EXTERIORES;35000;Ministério das Relações Exteriores - Unidades com vínculo direto;35000;Ministério das Relações Exteriores
+35201;FUNDACAO ALEXANDRE DE GUSMAO;35201;Fundação Alexandre de Gusmão;35000;Ministério das Relações Exteriores
+36201;FUNDACAO OSWALDO CRUZ;36201;Fundação Oswaldo Cruz;36000;Ministério da Saúde
+36210;HOSPITAL NOSSA SENHORA DA CONCEICAO S/A;36210;Hospital Nossa Senhora da Conceição S.A.;36000;Ministério da Saúde
+36211;FUNDACAO NACIONAL DE SAUDE;36211;Fundação Nacional de Saúde;36000;Ministério da Saúde
+36212;AGENCIA NACIONAL DE VIGILANCIA SANITARIA;36212;Agência Nacional de Vigilância Sanitária;36000;Ministério da Saúde
+36213;AGENCIA NACIONAL DE SAUDE SUPLEMENTAR;36213;Agência Nacional de Saúde Suplementar;36000;Ministério da Saúde
+36901;FUNDO NACIONAL DE SAUDE;36000;Ministério da Saúde - Unidades com vínculo direto;36000;Ministério da Saúde
+37101;CONTROLADORIA GERAL DA UNIAO;37000;Controladoria-Geral da União - Unidades com vínculo direto;37000;Controladoria-Geral da União
+39101;MINISTERIO DOS TRANSPORTES;39000;Ministério dos Transportes - Unidades com vínculo direto;39000;Ministério dos Transportes
+39207;VALEC-ENGENHARIA, CONSTRUCOES E FERROVIAS S/A;29209;VALEC Engenharia, Construções e Ferrovias S.A.;39000;Ministério dos Transportes
+39250;AGENCIA NAC. DE TRANSPORTES TERRESTRES - ANTT;39250;Agência Nacional de Transportes Terrestres;39000;Ministério dos Transportes
+39252;DEPTO.NAC.DE INFRA-ESTRUTURA DE TRANSPORTES;39252;Departamento Nacional de Infraestrutura de Transportes;39000;Ministério dos Transportes
+39905;FUNDO NACIONAL DE SEG. E EDUCACAO DO TRANSITO;56901;Fundo Nacional de Segurança e Educação de Trânsito;39000;Ministério dos Transportes
+40101;MINISTERIO DO TRABALHO E EMPREGO;40000;Ministério do Trabalho e Emprego - Unidades com vínculo direto;40000;Ministério do Trabalho e Emprego
+40203;FUNDACAO JORGE DUPRAT FIG.DE SEG.MED.TRABALHO;37201;Fundação Jorge Duprat Figueiredo, de Segurança e Medicina do Trabalho;40000;Ministério do Trabalho e Emprego
+40901;FUNDO DE AMPARO AO TRABALHADOR - FAT;38901;Fundo de Amparo ao Trabalhador;40000;Ministério do Trabalho e Emprego
+41101;MINISTERIO DAS COMUNICACOES;41000;Ministério das Comunicações - Unidades com vínculo direto;41000;Ministério das Comunicações
+41231;AGENCIA NACIONAL DE TELECOMUNICACOES;41231;Agêncial Nacional de Telecomunicações;41000;Ministério das Comunicações
+41260;TELECOMUNICACOES BRASILEIRAS S.A -TELEBRAS;24216;Telecomunicações Brasileiras S.A.;41000;Ministério das Comunicações
+41902;FUNDO DE UNIVERS.DOS SERV.DE TELECOMUN-FUST;41232;Fundo de Universalização dos Serviços de Telecomunicações;41000;Ministério das Comunicações
+41903;FUNDO P/O DESENV.TECNOL.DAS TELECOM.-FUNTTEL;41903;Fundo para o Desenvolvimento Tecnológico das Telecomunicações;41000;Ministério das Comunicações
+42101;MINISTERIO DA CULTURA;42000;Ministério da Cultura - Unidades com vínculo direto;42000;Ministério da Cultura
+42201;FUNDACAO CASA RUI BARBOSA;20403;Fundação Casa de Rui Barbosa;42000;Ministério da Cultura
+42202;BIBLIOTECA NACIONAL;20404;Fundação Biblioteca Nacional;42000;Ministério da Cultura
+42203;FUNDACAO CULTURAL PALMARES;20408;Fundação Cultural Palmares;42000;Ministério da Cultura
+42204;INSTITUTO DO PATRIMONIO HIST. E ART. NACIONAL;20411;Instituto do Patrimônio Histórico e Artístico Nacional;42000;Ministério da Cultura
+42205;FUNDACAO NACIONAL DE ARTES;20412;Fundação Nacional de Artes;42000;Ministério da Cultura
+42206;AGENCIA NACIONAL DO CINEMA;20203;Agência Nacional do Cinema;42000;Ministério da Cultura
+42207;INSTITUTO BRASILEIRO DE MUSEUS;42207;Instituto Brasileiro de Museus;42000;Ministério da Cultura
+42902;FUNDO NACIONAL DE CULTURA;34902;Fundo Nacional de Cultura;42000;Ministério da Cultura
+44101;MINIST. DO MEIO AMBIENTE E MUDANCA DO CLIMA;44000;Ministério do Meio Ambiente e Mudança do Clima - Unidades com vínculo direto;44000;Ministério do Meio Ambiente e Mudança do Clima
+44102;SERVICO FLORESTAL BRASILEIRO - SFB;44208;Serviço Florestal Brasileiro;44000;Ministério do Meio Ambiente e Mudança do Clima
+44201;INST.BRAS.DO MEIO AMB.E REC.NAT.RENOVAVEIS;20701;Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis;44000;Ministério do Meio Ambiente e Mudança do Clima
+44206;INSTITUTO DE PESQUISAS JARDIM BOTANICO DO RJ;44206;Instituto de Pesquisas Jardim Botânico do Rio de Janeiro;44000;Ministério do Meio Ambiente e Mudança do Clima
+44207;INST.CHICO MENDES DE CONSER.DA BIODIVERSIDADE;44207;Instituto Chico Mendes de Conservação da Biodiversidade;44000;Ministério do Meio Ambiente e Mudança do Clima
+44901;FUNDO NACIONAL DO MEIO AMBIENTE;44204;Fundo Nacional do Meio Ambiente;44000;Ministério do Meio Ambiente e Mudança do Clima
+44902;FUNDO NACIONAL SOBRE MUDANCAS DO CLIMA;44902;Fundo Nacional sobre Mudança no Clima;44000;Ministério do Meio Ambiente e Mudança do Clima
+46101;MINIST.DA GESTAO E DA INOVACAO EM SERV.PUBLIC;46000;Ministério da Gestão e da Inovação em Serviços Públicos - Unidades com vínculo direto;46000;Ministério da Gestão e da Inovação em Serviços Públicos
+46102;ARQUIVO NACIONAL;46000;Ministério da Gestão e da Inovação em Serviços Públicos - Unidades com vínculo direto;46000;Ministério da Gestão e da Inovação em Serviços Públicos
+46201;FUNDACAO ESCOLA NACIONAL DE ADM.PUBLICA-ENAP;20202;Fundação Escola Nacional de Administração Pública;46000;Ministério da Gestão e da Inovação em Serviços Públicos
+46203;INSTITUTO NACIONAL TECNOLOGIA DA INFORMACAO;24208;Instituto Nacional de Tecnologia da Informação;46000;Ministério da Gestão e da Inovação em Serviços Públicos
+47101;MINISTERIO DO PLANEJAMENTO E ORCAMENTO;47000;Ministério do Planejamento e Orçamento - Unidades com vínculo direto;47000;Ministério do Planejamento e Orçamento
+47204;INSTITUTO DE PESQUISA ECONOMICA APLICADA;61201;Instituto de Pesquisa Econômica Aplicada;47000;Ministério do Planejamento e Orçamento
+47205;FUNDACAO INST.BRAS.DE GEOGRAFIA E ESTATISTICA;25205;Fundação Instituto Brasileiro de Geografia e Estatística;47000;Ministério do Planejamento e Orçamento
+49101;MINIST.DO DESENVOLV.AGRARIO E AGRI.FAMILIAR;49000;Ministério do Desenvolvimento Agrário e Agricultura Familiar - Unidades com vínculo direto;49000;Ministério do Desenvolvimento Agrário e Agricultura Familiar
+49201;INSTITUTO NAC. DE COLONIZACAO E REF. AGRARIA;22201;Instituto Nacional de Colonização e Reforma Agrária;49000;Ministério do Desenvolvimento Agrário e Agricultura Familiar
+49202;COMPANHIA NACIONAL DE ABASTECIMENTO;22211;Companhia Nacional de Abastecimento;49000;Ministério do Desenvolvimento Agrário e Agricultura Familiar
+51101;MINISTERIO DO ESPORTE;51000;Ministério do Esporte - Unidades com vínculo direto;51000;Ministério do Esporte
+52101;MINISTERIO DA DEFESA;52000;Ministério da Defesa - Unidades com vínculo direto;52000;Ministério da Defesa
+52111;COMANDO DA AERONAUTICA;52111;Comando da Aeronáutica;52000;Ministério da Defesa
+52121;COMANDO DO EXERCITO;52121;Comando do Exército;52000;Ministério da Defesa
+52131;COMANDO DA MARINHA;52131;Comando da Marinha;52000;Ministério da Defesa
+52133;SECRET.DA COMISSAO INTERMIN.P/OS REC.DO MAR;52131;Comando da Marinha;52000;Ministério da Defesa
+52211;CAIXA DE FINANC. IMOBILIARIO DA AERONAUTICA;52211;Caixa de Financiamento Imobiliário da Aeronáutica;52000;Ministério da Defesa
+52221;INDUSTRIA DE MATERIAL BELICO DO BRASIL-IMBEL;52221;Indústria de Material Bélico do Brasil;52000;Ministério da Defesa
+52222;FUNDACAO OSORIO;52222;Fundação Osório;52000;Ministério da Defesa
+52232;CAIXA DE CONST.DE CASAS DO PESSOAL DA MARINHA;31280;Caixa de Construções de Casas para o Pessoal da Marinha do Brasil;52000;Ministério da Defesa
+52233;AMAZONIA AZUL TECNOLOGIAS DE DEFESA S.A.;52233;Amazônia Azul Tecnologia de Defesa S.A.;52000;Ministério da Defesa
+52901;FUNDO DO MINISTERIO DA DEFESA;52000;Ministério da Defesa - Unidades com vínculo direto;52000;Ministério da Defesa
+52902;FUNDO DE ADM. DO HOSPITAL DAS FORCAS ARMADAS;52000;Ministério da Defesa - Unidades com vínculo direto;52000;Ministério da Defesa
+52903;FUNDO DO SERVICO MILITAR;52000;Ministério da Defesa - Unidades com vínculo direto;52000;Ministério da Defesa
+52911;FUNDO AERONAUTICO;52911;Fundo Aeronáutico;52000;Ministério da Defesa
+52921;FUNDO DO EXERCITO;52904;Fundo do Exército;52000;Ministério da Defesa
+52931;FUNDO NAVAL;52131;Comando da Marinha;52000;Ministério da Defesa
+52932;FUNDO DE DESENV.DO ENS.PROFISSIONAL MARITIMO;52131;Comando da Marinha;52000;Ministério da Defesa
+53101;MIN. DA INTEGR. E DO DESENVOLVIMENTO REGIONAL;53000;Ministério da Integração e do Desenvolvimento Regional - Unidades com vínculo direto;53000;Ministério da Integração e do Desenvolvimento Regional
+53201;COMPANHIA DE DESENV. DO VALE DO SAO FRANCISCO;22203;Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba;53000;Ministério da Integração e do Desenvolvimento Regional
+53202;SUPERINTEND.DO DESENVOLV.DA AMAZONIA-SUDAM;53202;Superintendência do Desenvolvimento da Amazônia;53000;Ministério da Integração e do Desenvolvimento Regional
+53203;SUPERINT. DO DESENVOLV. DO NORDESTE - SUDENE;53203;Superintendência do Desenvolvimento do Nordeste;53000;Ministério da Integração e do Desenvolvimento Regional
+53204;DEPARTAMENTO NAC. DE OBRAS CONTRA AS SECAS;22204;Departamento Nacional de Obras Contra as Secas;53000;Ministério da Integração e do Desenvolvimento Regional
+53207;SUPERINT. DE DESENV. DO CENTRO-OESTE - SUDECO;53207;Superintendência de Desenvolvimento do Centro-Oeste;53000;Ministério da Integração e do Desenvolvimento Regional
+53210;AGENCIA NACIONAL DE AGUAS - ANA;44205;Agência Nacional de Águas e Saneamento Básico;53000;Ministério da Integração e do Desenvolvimento Regional
+54101;MINISTERIO DO TURISMO;54000;Ministério do Turismo - Unidades com vínculo direto;54000;Ministério do Turismo
+54901;FUNDO GERAL DE TURISMO - FUNGETUR;54901;Fundo Geral de Turismo;54000;Ministério do Turismo
+55101;MIN.DESENV.E ASSIT.SOCIAL,FAM.E COMBATE FOME;55000;Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome - Unidades com vín;55000;Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome
+55901;FUNDO NACIONAL DE ASSISTENCIA SOCIAL;55001;Fundo Nacional de Assistência Social;55000;Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome
+56101;MINISTERIO DAS CIDADES;56000;Ministério das Cidades - Unidades com vínculo direto;56000;Ministério das Cidades
+56201;EMPRESA DE TRENS URBANOS DE PORTO ALEGRE S/A;29205;Empresa de Trens Urbanos de Porto Alegre;56000;Ministério das Cidades
+56202;COMPANHIA BRASILEIRA DE TRENS URBANOS - CBTU;29214;Companhia Brasileira de Trens Urbanos;56000;Ministério das Cidades
+56902;FUNDO NAC.DE HABIT.DE INTERESSE SOCIAL-FNHIS;56902;Fundo Nacional de Habitação de Interesse Social;56000;Ministério das Cidades
+58101;MINISTERIO DA PESCA E AQUICULTURA;58000;Ministério da Pesca e Aquicultura - Unidades com vínculo direto;58000;Ministério da Pesca e Aquicultura
+60101;GABINETE DA VICE-PRESIDENCIA DA REPUBLICA;60000;Gabinete da Vice-Presidência da República;20000;Presidência da República
+63101;ADVOCACIA-GERAL DA UNIAO - AGU;63000;Advocacia-Geral da União - Unidades com vínculo direto;63000;Advocacia-Geral da União
+65101;MINISTERIO DAS MULHERES;65000;Ministério das Mulheres - Unidades com vínculo direto;65000;Ministério das Mulheres
+67101;MINISTERIO DA IGUALDADE RACIAL;67000;Ministério da Igualdade Racial - Unidades com vínculo direto;67000;Ministério da Igualdade Racial
+68101;MINISTERIO DE PORTOS E AEROPORTOS;68000;Ministério de Portos e Aeroportos - Unidades com vínculo direto;68000;Ministério de Portos e Aeroportos
+68201;AGENCIA NAC. DE TRANSPORTES AQUAVIARIOS-ANTAQ;68201;Agência Nacional de Transportes Aquaviários;68000;Ministério de Portos e Aeroportos
+68213;AGENCIA NACIONAL DE AVIACAO CIVIL;62201;Agência Nacional de Aviação Civil;68000;Ministério de Portos e Aeroportos
+68901;FUNDO DA MARINHA MERCANTE;49901;Fundo da Marinha Mercante;68000;Ministério de Portos e Aeroportos
+68902;FUNDO NACIONAL DE AVIACAO CIVIL;62901;Fundo Nacional de Aviação Civil;68000;Ministério de Portos e Aeroportos
+69101;SECRETARIA DA MICRO E PEQUENA EMPRESA-SMPE/PR;69000;Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte - Unidades com víncu;69000;Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte
+71101;RECURSOS SOB SUPERVISAO DO MF - EFU;25000;Ministério da Fazenda - Unidades com vínculo direto;25000;Ministério da Fazenda
+71102;RECURSOS SOB SUPERVISAO DO MPO;47000;Ministério do Planejamento e Orçamento - Unidades com vínculo direto;47000;Ministério do Planejamento e Orçamento
+71103;ENCARGOS FINANC.DA UNIAO-SENTENCAS JUDICIAIS;25000;Ministério da Fazenda - Unidades com vínculo direto;25000;Ministério da Fazenda
+71104;REMUN.DE AGENTES FINANC. - REC.SOB SUPERV./MF;25000;Ministério da Fazenda - Unidades com vínculo direto;25000;Ministério da Fazenda
+71903;FUNDO SOCIAL - FS;20101;Presidência da República;20000;Presidência da República
+71904;FUNDO DE ESTAB.DO SEG.RURAL-FESR-R.S/SUP.MF;25000;Ministério da Fazenda - Unidades com vínculo direto;25000;Ministério da Fazenda
+71905;FUNDO DE GAR. A EXPORTACAO-FGE-REC.SOB SUP.MF;25000;Ministério da Fazenda - Unidades com vínculo direto;25000;Ministério da Fazenda
+71906;FUNDO ESPECIAL DE FINANCIAMENTO DE CAMPANHA;20101;Presidência da República;20000;Presidência da República
+72140;RECURSOS SOB GESTAO DO MGI;46000;Ministério da Gestão e da Inovação em Serviços Públicos - Unidades com vínculo direto;46000;Ministério da Gestão e da Inovação em Serviços Públicos
+72146;RECURSOS SOB SUPERVISAO DO MGI;46000;Ministério da Gestão e da Inovação em Serviços Públicos - Unidades com vínculo direto;46000;Ministério da Gestão e da Inovação em Serviços Públicos
+72152;RECURSOS SOB SUPER. DO MINISTERIO DA DEFESA;52000;Ministério da Defesa - Unidades com vínculo direto;52000;Ministério da Defesa
+72225;RECURSOS SOB SUPERVISAO DA RFB;46000;Ministério da Gestão e da Inovação em Serviços Públicos - Unidades com vínculo direto;46000;Ministério da Gestão e da Inovação em Serviços Públicos
+72233;RECURSOS SOB SUPERVISAO DO INSS;37202;Instituto Nacional do Seguro Social;33000;Ministério da Previdência Social
+73101;RECURSOS SOB SUPERVISAO DO MF;25000;Ministério da Fazenda - Unidades com vínculo direto;25000;Ministério da Fazenda
+73107;RECURSOS SOB SUPERVISAO DO MEC;26298;Fundo Nacional de Desenvolvimento da Educação;26000;Ministério da Educação
+73108;TRANSF.CONSTITUCIONAIS-REC.SOB SUP. MF;25000;Ministério da Fazenda - Unidades com vínculo direto;25000;Ministério da Fazenda
+73109;RECURSOS SOB SUPERV.MIN.DO ESPORTE E TURISMO;55000;Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome - Unidades com vín;55000;Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome
+73111;RECURSOS SOB SUPERV. DO MIN. DO MEIO AMBIENTE;44208;Serviço Florestal Brasileiro;44000;Ministério do Meio Ambiente e Mudança do Clima
+73113;RECURSOS SOB SUPERVISAO DO MGI;46000;Ministério da Gestão e da Inovação em Serviços Públicos - Unidades com vínculo direto;46000;Ministério da Gestão e da Inovação em Serviços Públicos
+73116;RECURSOS SOB SUPERVISAO DA ANP;32205;Agência Nacional do Petróleo, Gás Natural e Biocombustíveis;32000;Ministério de Minas e Energia
+73118;RECURSOS SOB SUPERVISAO DA ANEEL;32210;Agência Nacional de Energia Elétrica;32000;Ministério de Minas e Energia
+73119;RECURSOS SOB SUPERVISAO DA ANM;32396;Agência Nacional de Mineração;32000;Ministério de Minas e Energia
+73120;RECURSOS POLITICA NACIONAL ALDIR BLANC;34902;Fundo Nacional de Cultura;42000;Ministério da Cultura
+73901;FUNDO CONSTITUCIONAL DO DISTRITO FEDERAL-FCDF;25915;Fundo Constitucional do Distrito Federal;25000;Ministério da Fazenda
+74101;RECURSOS SOB SUPERV. DO MIN. FAZENDA - OOC/MF;25000;Ministério da Fazenda - Unidades com vínculo direto;25000;Ministério da Fazenda
+74102;RECURSOS SOB SUPERVISAO DO MIN. DA FAZENDA;25000;Ministério da Fazenda - Unidades com vínculo direto;25000;Ministério da Fazenda
+74120;RECURSOS SOB SUPERVISAO DO MEMPE;69000;Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte - Unidades com víncu;69000;Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte
+74201;RECURSOS SOB SUPERV. DA SUSEP-MF;25208;Superintendência de Seguros Privados;25000;Ministério da Fazenda
+74202;RECURSOS SOB SUPERVISAO DA ANS;36213;Agência Nacional de Saúde Suplementar;36000;Ministério da Saúde
+74203;REC. SOB SUPERVISAO DO INCRA-MDA;22201;Instituto Nacional de Colonização e Reforma Agrária;49000;Ministério do Desenvolvimento Agrário e Agricultura Familiar
+74204;REC.S/SUP. CAIXA CONST.CASAS P/PESSOAL DA MB;31280;Caixa de Construções de Casas para o Pessoal da Marinha do Brasil;52000;Ministério da Defesa
+74205;REC.SOB SUP.CAIXA DE FIN.IMOB.DA AERONAUTICA;52211;Caixa de Financiamento Imobiliário da Aeronáutica;52000;Ministério da Defesa
+74901;RECURSOS SOB SUPERVISAO DO FUNCAFE/MAPA;22905;Fundo de Defesa da Economia Cafeeira;22000;Ministério da Agricultura e Pecuária
+74902;RECURSOS SOB SUPERVISAO DO FIES;26298;Fundo Nacional de Desenvolvimento da Educação;26000;Ministério da Educação
+74904;REC.SOB SUP./FUNDO DA MAR.MERCANTE/FMM-PORTOS;68000;Ministério de Portos e Aeroportos - Unidades com vínculo direto;68000;Ministério de Portos e Aeroportos
+74905;RECURSOS SOB SUPERVISAO DO FUNTTEL;41903;Fundo para o Desenvolvimento Tecnológico das Telecomunicações;41000;Ministério das Comunicações
+74906;REC.S/SUP.FUNDO/TERRAS REF.AG.-BANCO DA TERRA;49001;Fundo de Terras;49000;Ministério do Desenvolvimento Agrário e Agricultura Familiar
+74908;RECURSOS SOB SUPERVISAO DO FUNGETUR/MTUR;54901;Fundo Geral de Turismo;54000;Ministério do Turismo
+74910;REC.S/SUP.DO FUNDO NAC.DES.CIENT.E TEC.-FNDCT;24901;Fundo Nacional de Desenvolvimento Científico e Tecnológico;24000;Ministério da Ciência, Tecnologia e Inovação
+74912;RECURSOS SOB SUPERV. DO FUNDO NAC. DE CULTURA;34902;Fundo Nacional de Cultura;42000;Ministério da Cultura
+74913;RECURSOS SOB SUPERVISAO DO FNO-MDR;53901;Fundo Constitucional de Financiamento do Norte;53000;Ministério da Integração e do Desenvolvimento Regional
+74914;RECURSOS SOB SUPERVISAO DO FCO-MDR;53902;Fundo Constitucional de Financiamento do Centro-Oeste;53000;Ministério da Integração e do Desenvolvimento Regional
+74915;RECURSOS SOB SUPERVISAO DO FNE-MDR;53903;Fundo Constitucional de Financiamento do Nordeste;53000;Ministério da Integração e do Desenvolvimento Regional
+74916;REC.S/SUP.DO FUNDO NAC. S/MUDANCAS DO CLIMA;44902;Fundo Nacional sobre Mudança no Clima;44000;Ministério do Meio Ambiente e Mudança do Clima
+74917;RECURSOS SOB SUPERVISAO DO FDA-MDR;74917;Fundo de Desenvolvimento da Amazônia;53000;Ministério da Integração e do Desenvolvimento Regional
+74918;RECURSOS SOB SUPERVISAO DO FDNE-MDR;74918;Fundo de Desenvolvimento do Nordeste;53000;Ministério da Integração e do Desenvolvimento Regional
+74919;FUNDO DE DESENV. DO CENTRO-OESTE-FDCO-MDR;74919;Fundo de Desenvolvimento do Centro-Oeste;53000;Ministério da Integração e do Desenvolvimento Regional
+74920;REC SOB SUPERV FUNDO UNIV SERV TELECOM FUST;41232;Fundo de Universalização dos Serviços de Telecomunicações;41000;Ministério das Comunicações
+74921;RECURSOS SOB SUPERVISAO DO FIIS/PR;20101;Presidência da República;20000;Presidência da República
+75101;REC.SOB SUPERV. DO ME - DIVIDA PUB FED;25000;Ministério da Fazenda - Unidades com vínculo direto;25000;Ministério da Fazenda
+81101;MINISTERIO DOS DIREITOS HUMANOS - MDH;81000;Ministério dos Direitos Humanos e Cidadania - Unidades com vínculo direto;81000;Ministério dos Direitos Humanos e Cidadania
+81901;FUNDO NAC.PARA A CRIANCA E O ADOLESCENTE-FNCA;30913;Fundo Nacional para a Criança e o Adolescente;81000;Ministério dos Direitos Humanos e Cidadania
+81902;FUNDO NACIONAL DO IDOSO - FNI;30914;Fundo Nacional do Idoso;81000;Ministério dos Direitos Humanos e Cidadania
+83201;BANCO CENTRAL DO BRASIL;25201;Banco Central do Brasil - Orçamento Fiscal e Seguridade Social - Unidades com vínculo direto;25201;Banco Central do Brasil - Orçamento Fiscal e Seguridade Social
+84101;MINISTERIO DOS POVOS INDIGENAS - ADM DIRETA;84000;Ministério dos Povos Indígenas - Unidades com vínculo direto;84000;Ministério dos Povos Indígenas
+84201;FUNDACAO NACIONAL DOS POVOS INDIGENAS;30202;Fundação Nacional dos Povos Indígenas;84000;Ministério dos Povos Indígenas
+90000;RESERVA DE CONTINGENCIA;90000;Reserva de Contingência;25000;Ministério da Fazenda

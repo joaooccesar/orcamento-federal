@@ -1,0 +1,8 @@
+﻿cod_grupo;grupo;cod_categoria;categoria;tipo_despesa
+1;Pessoal e Encargos Sociais;3;DESPESAS CORRENTES;Primária
+2;Juros e Encargos da Dívida;3;DESPESAS CORRENTES;Dívida
+3;Outras Despesas Correntes;3;DESPESAS CORRENTES;Primária
+4;Investimentos;4;DESPESAS DE CAPITAL;Primária
+5;Inversões Financeiras;4;DESPESAS DE CAPITAL;Primária
+6;Amortização/Refinanciamento da Dívida;4;DESPESAS DE CAPITAL;Dívida
+9;Reserva de Contingência;9;RESERVA DE CONTINGENCIA;Reserva de contingência

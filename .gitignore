@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+data/raw/*.csv
+data/raw/*.tmp
+*.pbix.bak
+.DS_Store
+Thumbs.db
