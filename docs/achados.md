@@ -8,7 +8,7 @@ _Gerado automaticamente por `src/analise.py`. Valores em reais correntes._
 |---|---|---|---|---|---|
 | 2024 | Fechado | R$ 5.428 bi | R$ 4.491 bi | 82,8% | 87,4% |
 | 2025 | Fechado | R$ 5.738 bi | R$ 4.868 bi | 84,8% | 86,0% |
-| 2026 | Em andamento | R$ 6.429 bi | R$ 5.116 bi | 79,6% | 77,4% |
+| 2026 | Em andamento | R$ 6.428 bi | R$ 5.135 bi | 79,9% | 77,9% |
 
 ## Composição do orçamento (2025)
 
@@ -22,10 +22,10 @@ _Gerado automaticamente por `src/analise.py`. Valores em reais correntes._
 
 | Grupo | 2024 | 2025 | 2026 |
 |---|---|---|---|
-| Investimentos | 46,3% | 51,3% | 41,1% |
-| Inversões Financeiras | 74,7% | 64,4% | 74,6% |
-| Pessoal e Encargos Sociais | 90,5% | 88,3% | 75,3% |
-| Outras Despesas Correntes | 89,2% | 89,1% | 79,2% |
+| Investimentos | 46,3% | 51,3% | 42,0% |
+| Inversões Financeiras | 74,7% | 64,4% | 74,9% |
+| Pessoal e Encargos Sociais | 90,5% | 88,3% | 75,4% |
+| Outras Despesas Correntes | 89,2% | 89,1% | 79,7% |
 
 ## Órgãos com menor execução (2025, orçamento ≥ R$ 5 bi)
 
